@@ -1,0 +1,32 @@
+TP 4   |   Gestion d'un parc informatique   |   CI 1
+Schéma des classes et responsabilités
+
+ ParcInformatique  1  *-------------------  0..*  Equipement (abstraite)
+                                                        /_\
+                                                         |
+                      +----------------------------------+-------------+
+                      |                                  |             |
+                PosteTravail                          Serveur    EquipementReseau
+
+*   Composition. Le parc possède les objets qu'il accepte. Un équipement
+    créé hors du parc peut également vivre seul.
+ /_\ Héritage public. Les trois catégories partagent l'interface Equipement.
+
+Equipement
+    Identité, numéro de série, marque, modèle, année, prix et état.
+    Attribue les identifiants et compte les instances vivantes.
+    Contrôle les changements d'état et de prix. Affiche la fiche commune.
+    Délègue la catégorie et le calcul de maintenance aux classes concrètes.
+
+PosteTravail
+    Système d'exploitation, RAM (Go), utilisateur. Permet l'affectation.
+Serveur
+    Nombre de cœurs, stockage (To), indicateur de virtualisation.
+EquipementReseau
+    Nombre de ports, débit (Gbps), adresse IP d'administration.
+
+ParcInformatique
+    Possède un vector de unique_ptr<Equipement>. Contrôle les doublons,
+    recherche, supprime, filtre les fiches et additionne les coûts.
+
+Le rapport développe les choix de modélisation et l'analyse de complexité.

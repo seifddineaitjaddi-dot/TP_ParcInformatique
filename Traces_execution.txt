@@ -1,0 +1,112 @@
+
+=== TP 4 | GESTION D'UN PARC INFORMATIQUE ===
+[OK] Ajout de 2 postes, 2 serveurs et 2 equipements reseau
+[OK] Maintenance initiale : 1757 EUR
+[OK] Doublon DELL-24-001 refuse et objet temporaire libere
+[OK] Recherche par numero de serie
+[OK] Poste libre retrouve par ID
+[OK] Utilisateur affecte au poste Dell
+[OK] Serveur HPE en maintenance : 890 EUR
+[OK] Switch Cisco avant reforme : 394 EUR
+[OK] Switch Cisco hors service : 0 EUR
+
+=== INVENTAIRE COMPLET DU PARC INFORMATIQUE ===
+[ID #1] Poste de travail | SN : DELL-24-001 | Dell Latitude 5540 (2024)
+  En service | Achat : 1400.00 EUR | Maintenance/an : 95.00 EUR
+  OS : Ubuntu 24.04 LTS | RAM : 64 Go | Utilisateur : M. Ben Abdellah
+
+[ID #2] Poste de travail | SN : LEN-25-002 | Lenovo ThinkPad E14 (2025)
+  En service | Achat : 1000.00 EUR | Maintenance/an : 50.00 EUR
+  OS : Windows 11 Pro | RAM : 32 Go | Utilisateur : S. Amrani
+
+[ID #3] Serveur | SN : HPE-23-104 | HPE ProLiant DL380 (2023)
+  En maintenance | Achat : 6500.00 EUR | Maintenance/an : 890.00 EUR
+  CPU : 32 coeurs | Stockage : 8 To | Virtualise : Oui
+
+[ID #4] Serveur | SN : DELL-22-008 | Dell PowerEdge R350 (2022)
+  En service | Achat : 3000.00 EUR | Maintenance/an : 300.00 EUR
+  CPU : 8 coeurs | Stockage : 4 To | Virtualise : Non
+
+[ID #5] Equipement reseau | SN : CSCO-SW-09 | Cisco Catalyst 9300 (2022)
+  Hors service | Achat : 2200.00 EUR | Maintenance/an : 0.00 EUR
+  Ports : 48 | Debit : 10 Gbps | IP admin : 192.168.10.1
+
+[ID #6] Equipement reseau | SN : NET-SW-24 | Netgear GS724T (2024)
+  En service | Achat : 400.00 EUR | Maintenance/an : 28.00 EUR
+  Ports : 24 | Debit : 1 Gbps | IP admin : 192.168.10.2
+
+
+=== INVENTAIRE FILTRE | En service ===
+[ID #1] Poste de travail | SN : DELL-24-001 | Dell Latitude 5540 (2024)
+  En service | Achat : 1400.00 EUR | Maintenance/an : 95.00 EUR
+  OS : Ubuntu 24.04 LTS | RAM : 64 Go | Utilisateur : M. Ben Abdellah
+
+[ID #2] Poste de travail | SN : LEN-25-002 | Lenovo ThinkPad E14 (2025)
+  En service | Achat : 1000.00 EUR | Maintenance/an : 50.00 EUR
+  OS : Windows 11 Pro | RAM : 32 Go | Utilisateur : S. Amrani
+
+[ID #4] Serveur | SN : DELL-22-008 | Dell PowerEdge R350 (2022)
+  En service | Achat : 3000.00 EUR | Maintenance/an : 300.00 EUR
+  CPU : 8 coeurs | Stockage : 4 To | Virtualise : Non
+
+[ID #6] Equipement reseau | SN : NET-SW-24 | Netgear GS724T (2024)
+  En service | Achat : 400.00 EUR | Maintenance/an : 28.00 EUR
+  Ports : 24 | Debit : 1 Gbps | IP admin : 192.168.10.2
+
+
+=== BILAN DU PARC ===
+  Equipements dans le parc       6
+  Objets actifs en memoire       6
+  Cout total d'acquisition       14500.00 EUR
+  Maintenance annuelle           1363.00 EUR
+[OK] Bilan avant suppression
+[OK] Poste Lenovo retrouve
+[OK] Poste Lenovo supprime par ID
+
+=== BILAN DU PARC ===
+  Equipements dans le parc       5
+  Objets actifs en memoire       5
+  Cout total d'acquisition       13500.00 EUR
+  Maintenance annuelle           1313.00 EUR
+[OK] Bilan apres suppression
+[OK] Seconde suppression refusee
+[OK] Parc detruit, compteur a zero
+
+=== CYCLE DE VIE ET CHANGEMENTS D'ETAT ===
+Avant le bloc : 0
+[ID #8] Poste de travail | SN : PC-01 | HP ProBook (2021)
+  En service | Achat : 1000.00 EUR | Maintenance/an : 50.00 EUR
+  OS : Linux | RAM : 32 Go | Utilisateur : Non affecte
+[ID #9] Serveur | SN : SRV-01 | HPE DL360 (2020)
+  En service | Achat : 2000.00 EUR | Maintenance/an : 200.00 EUR
+  CPU : 16 coeurs | Stockage : 2 To | Virtualise : Non
+[OK] Etat initial en service
+Dans le bloc : 3
+[OK] Copie avec ID distinct et etat conserve
+[OK] Retour en service autorise apres maintenance, copie independante
+[OK] Reactivation apres reforme refusee
+[OK] Maintenance apres reforme refusee
+[OK] 32 Go : pas de supplement
+[OK] 16 coeurs : pas de supplement
+[OK] Poste et serveur reformes : 0 EUR
+Apres le bloc : 0
+[OK] Destruction des trois objets
+
+=== CAS LIMITES ===
+[OK] Parc vide, pointeur nul et recherches sans resultat
+[OK] Serie vide refusee
+[OK] Annee 1989 refusee
+[OK] Prix nul refuse
+[OK] RAM nulle refusee
+[OK] Nombre de coeurs nul refuse
+[OK] Stockage negatif refuse
+[OK] Nombre de ports nul refuse
+[OK] Debit nul refuse
+[OK] Compteur intact apres les refus
+[OK] Modification vers un prix negatif refusee
+[OK] Annee 1990 acceptee, prix conserve et majoration a 33 Go
+[OK] 17 coeurs : un seul coeur majore
+[OK] Seuil de 10 Gbps inclus
+[OK] Compteur final a zero
+
+Tous les controles ont reussi.
